@@ -5,7 +5,7 @@ Welcome to the TuitionTrackerFinal wiki! Here I will be adding the Product Backl
 | 0 | Setup Oracle APEX Workspace and GitHub Repo | 1 | 1 | [x] |
 | 1 | KA: Learn Oracle APEX Basics (Pages, Forms, Interactive Reports) | 2 | 1 | [x] |
 | 2 | Feature: Create Database Tables from Class Diagram | 5 | 1 | [x] |
-| 3 | Feature: Load Fictional Sample Data (Employees and Sample Claims) | 2 | 1 | [ ] |
+| 3 | Feature: Load Fictional Sample Data (Employees and Sample Claims) | 2 | 1 | [x] |
 | 4 | Feature: Create Role-Based Login (Employee, Manager, HR, Payroll) | 3 | 1 | [ ] |
 | 5 | Feature: Create Claim Form with Courses and Save as Draft | 5 | 1 | [ ] |
 | 6 | Feature: Upload Proof of Payment and Grade Report Documents | 3 | 2 | [ ] |
