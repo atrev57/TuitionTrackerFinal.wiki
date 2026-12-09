@@ -47,14 +47,27 @@ As part of the claims processes, employees need to be able to upload receipts an
 <img width="1920" height="880" alt="PBI6Adddoc" src="https://github.com/user-attachments/assets/de7ff113-ce33-404e-886c-92762e0798ba" />
 <img width="1920" height="880" alt="PBI6NoChange" src="https://github.com/user-attachments/assets/899e2735-f142-455e-9353-b886c95f09f2" />
 
+## Bug Fix: Add returned_content_has column to CLAIM table
+Since this was the halfway point of my backlog, I asked Claude.AI for some help in analyzing the work I had so far to double check that everything was running smooth. The bug itself is the lack of a returned_content_has column, which would ensure that courses/purpose has to be changed before a claim can be resubmitted to the manager. It was a small bug, so fixing it was as easy as Claude.AI getting me an updated 01_create_tables.sql file and running an ALTER TABLE sql command. 
+
 ## #7 Feature: Submit a claim and track its status
+To be able to submit/track status claims, Claude.AI provided me with an sql file 03_workflow_package which checks that the claim is ready by running multiple checkpoints then moves it through the process of getting to a manager, then to HR, then Payroll while also updating/writing the history log of the process. 
 
 ## #8 Feature: Manager review of educational purpose
+Then I began work on the placeholder pages previously created, starting with Manager Review. For this we had the Manager review list and the Review page itself. 
+The Review page is where the Return, Endorse, and Decline buttons are for managers to decide on claims. They can also download any files an employee uploaded here, and any declines/returns that do not have a reason will throw an error. 
+
 
 ## #9 Feature: HR review with term and annual limit calculation
+Now we have the HR review, with a Review list and Review page. Review page is where HR can Approve, decline or return claims to managers. They can also suggest eligibility based on grades and courses. 
+For employees, they can see the reason the claim was returned/denied and the purpose HR claimed. 
+
 
 ## #10 Feature: Payroll records payment
+Payroll must be able to record the payments that are approved, so they have a list page that shows them claims that are awaiting payments or were recently paid. Payroll also can Record payments based on if they failed or were successful, in which the claim will either be deleted from the list or stay on the list with the issue stated.
 
 ## #11 Feature: Claim history of who, what, when and why.
+Since 03_workflow_package writes the history of the workflow, we can make a Claim history page in our web pages. Claude.AI aided me by providing a 04_history_protection sql file so that changes could not be made to the history page itself, and I added history to the employee, HR, Manager, and Payroll pages. 
 
 ## #12 Feature: Test the workflow with the sample claims
+Finally, it was running the full workflow through each page, ensuring everything either worked or showed proper errors when they were supposed to. I also re-ran some previous sql commands to check that nothing had broke within my tables. I ran these during development mostly but did two final full checks before I considered the prototype complete. 
