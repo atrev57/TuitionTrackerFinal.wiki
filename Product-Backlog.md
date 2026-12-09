@@ -15,3 +15,4 @@ Welcome to the TuitionTrackerFinal wiki! Here I will be adding the Product Backl
 | 10 | Feature: Create Payroll Page to Record Payment | 3 | 2 | [x] |
 | 11 | Feature: Record Claim History (Who, What, When, Why) | 2 | 2 | [x] |
 | 12 | Feature: Test Workflow with the Four Sample Claims | 3 | 2 | [x] |
+| 13 | Bug Fix: Add returned_content_has column to CLAIM table | 1 | 1 | [x] |
