@@ -30,8 +30,22 @@ What occurs when a page that cannot be accessed is loaded:
 <img width="1920" height="996" alt="PBI4Error" src="https://github.com/user-attachments/assets/ec5bd9c7-cabc-4ebc-961d-ed76de9290e9" />
 
 ## #5 Feature: Claim form with courses saved as a draft
+Here I added 2 pages, the My Claims report and the Claims form. My claims is what is visible to all employees so they can see/edit/create claims while the Claims form is where they would input the information for their claims. Since we want all employees to be able to make/edit their own claims, every user has access to these pages. 
+
+At this stage, our form has 6 columns:School name, Academic term, Term Start/End dates, Purpose Statement and Status. Status is blank for now, but our other columns are all value required text areas, as shown in the screenshot below, an error will occur if the boxes are left blank. 
+
+Also in our Claims report is a table detailing courses, in which rows can be added, deleted, or edited. They also have rules set for what information can be accepted into them.
+<img width="1580" height="236" alt="PBI5CourseTable" src="https://github.com/user-attachments/assets/51b37b55-f33f-4047-888d-8c8d6e980148" />
+<img width="245" height="40" alt="PBI5Badamt" src="https://github.com/user-attachments/assets/581af4d6-6c3f-405a-b9ab-00b42bda21f7" />
+<img width="1920" height="880" alt="PBI5Addrows" src="https://github.com/user-attachments/assets/e83a032c-47c3-40c7-819c-8813224b3b36" />
+
+The My Claims page features a table where users can see their claim information, including Status, submitted date and Approved Amount columns. Our focus here was making sure the Status column showed as a draft until the form could actually be submitted. 
+<img width="1920" height="880" alt="PBI5" src="https://github.com/user-attachments/assets/a0d6f563-74e8-441b-afab-a0ad4c058559" />
 
 ## #6 Feature: Upload proof of payment and grade reports
+As part of the claims processes, employees need to be able to upload receipts and grade report documents for review. And reviewers need to be able to access/download them. When documents are uploaded, they get added to a list that shows the File name, type, upload date and courses covered. They also cannot be altered after they are submitted. 
+<img width="1920" height="880" alt="PBI6Adddoc" src="https://github.com/user-attachments/assets/de7ff113-ce33-404e-886c-92762e0798ba" />
+<img width="1920" height="880" alt="PBI6NoChange" src="https://github.com/user-attachments/assets/899e2735-f142-455e-9353-b886c95f09f2" />
 
 ## #7 Feature: Submit a claim and track its status
 
