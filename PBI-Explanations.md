@@ -29,3 +29,18 @@ Results:
 What occurs when a page that cannot be accessed is loaded:
 <img width="1920" height="996" alt="PBI4Error" src="https://github.com/user-attachments/assets/ec5bd9c7-cabc-4ebc-961d-ed76de9290e9" />
 
+## #5 Feature: Claim form with courses saved as a draft
+
+## #6 Feature: Upload proof of payment and grade reports
+
+## #7 Feature: Submit a claim and track its status
+
+## #8 Feature: Manager review of educational purpose
+
+## #9 Feature: HR review with term and annual limit calculation
+
+## #10 Feature: Payroll records payment
+
+## #11 Feature: Claim history of who, what, when and why.
+
+## #12 Feature: Test the workflow with the sample claims
